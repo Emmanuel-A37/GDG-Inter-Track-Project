@@ -29,9 +29,9 @@ const App = () => {
         <Route
           path="/"
           element={
-            <UserProtectedRoute>
+            
               <Home />
-            </UserProtectedRoute>
+      
           }
         />
       </Routes>
