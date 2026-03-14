@@ -3,14 +3,26 @@ import { ChevronRight } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { Beaker } from "lucide-react";
 
-const Item = ({ item }) => {
+const Item = ({ item, title, onClick }) => {
   const navigate = useNavigate();
 
   const handleClick = () => {
+    if (onClick) {
+      onClick();
+      return;
+    }
+
+    if (!item) {
+      return;
+    }
+
     navigate(`/home/recent/${item.id}`, {
       state: { item },
     });
   };
+
+  const displayTitle = item?.title || title || "";
+
   return (
     <button
       onClick={handleClick}
@@ -20,7 +32,7 @@ const Item = ({ item }) => {
         <div className="bg-[#E7F2FD] w-12 h-12 flex items-center justify-center">
           <Beaker className="text-[#137FEC] w-6 h-6"/>
         </div>
-        <p className="font-bold">{item.title}</p>
+        <p className="font-bold">{displayTitle}</p>
       </div>
       <span className="">
         <ChevronRight />

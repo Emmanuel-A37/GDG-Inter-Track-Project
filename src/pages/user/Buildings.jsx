@@ -16,11 +16,33 @@ const Buildings = () => {
         setLoading(true);
         setError(null);
         try {
-            const endpoint = query ? `/routes/search?q=${encodeURIComponent(query)}` : '/routes';
-            const response = await api.get(endpoint);
-            if (response.data.success) {
-                setRoutes(response.data.data);
-            }
+            // const endpoint = query ? `/routes/search?q=${encodeURIComponent(query)}` : '/routes';
+            // const response = await api.get(endpoint);
+            // if (response.data.success) {
+            //     setRoutes(response.data.data);
+            // }
+            setRoutes([
+                {
+            id: 1,
+            start_building: 'Library',
+            end_building: 'Science Block',
+        },
+        {
+            id: 2,
+            start_building: 'Admin Block',
+            end_building: 'Cafeteria',
+        },
+        {
+            id: 3,
+            start_building: 'Hostel A',
+            end_building: 'Sports Complex',
+        },
+        {
+            id: 4,
+            start_building: 'Main Gate',
+            end_building: 'Engineering Block',
+        },
+            ]);
         } catch (err) {
             console.error('Error fetching routes:', err);
             setError('Failed to load routes');
