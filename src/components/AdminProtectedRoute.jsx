@@ -1,14 +1,14 @@
-import { Navigate } from "react-router-dom";
+import { Navigate } from "react-router-dom"
+import AuthService from "../services/auth.service"
 
-const AdminProtectedRoute = ({ children }) => {
-  
-  const isAdminAuthenticated = localStorage.getItem("admin_token");
+const AdminProtectedRoute = ({ children}) => {
+    const isAdminAuthenticated = AuthService.isAuthenticated();
+ 
+    if (!isAdminAuthenticated) {
+        return <Navigate to="/admin/login" replace />
+    }
 
-  if (!isAdminAuthenticated) {
-    return <Navigate to="/admin/login" replace />;
-  }
+    return children
+}
 
-  return children;
-};
-
-export default AdminProtectedRoute;
+export default AdminProtectedRoute
