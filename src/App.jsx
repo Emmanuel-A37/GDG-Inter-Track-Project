@@ -8,17 +8,16 @@ import Signup from "./pages/user/Signup";
 import Home from "./pages/user/Home";
 import Login from "./pages/user/Login"
 import UploadDirectionsDesktop from "./pages/Desktop/UploadDesktop/UploadDirectionsDesktop";
-import UploadBuildingDesktop from "./pages/Desktop/UploadDesktop/UploadBuildingDesktop";
-import UploadBuildingIpod from "./pages/Ipod/UploadIpod/UploadBuildingIpod";
-import EditBuildingIpod from "./pages/Ipod/EditBuildingIpod";
-import EditBuildingIpad from "./pages/Ipad/EditBuildingIpad";
-import EditBuildingDesktop from "./pages/Desktop/EditBuildingDesktop";
 import EditBuildingMobile from "./pages/Mobile/EditBuildingMobile";
+import UploadSuccessDesktop from "./pages/Desktop/UploadDesktop/UploadSuccessDesktop";
+import UploadFailureDesktop from "./pages/Desktop/UploadDesktop/UploadFailureDesktop"
+import ManageRoutes from "./pages/admin/ManageRoutes"
+
 
 const App = () => {
   return (
     <>
-      {/* <Routes>
+      <Routes>
         <Route path="/admin/login" element={<AdminLogin />} />
         <Route
           path="/admin/home"
@@ -43,8 +42,8 @@ const App = () => {
       
           }
         />
-      </Routes> */}
-      <EditBuildingMobile/>
+      </Routes>
+  {/* <EditBuildingMobile/> */}
     </>
   );
 };
