@@ -29,7 +29,7 @@ const AdminHome = () => {
           subtitle="Add or edit campus structures, landmarks, and lecture halls."
           buttonText="Upload Buildings"
           buttonIcon={ArrowIcon}
-          onClick={() => navigate("/")}
+          onClick={() => navigate("/admin/upload-building")}
         />
         <UploadCards
           imageSrc={Direction}
