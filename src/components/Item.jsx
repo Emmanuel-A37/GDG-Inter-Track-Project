@@ -16,7 +16,7 @@ const Item = ({ item, title, onClick }) => {
       return;
     }
 
-    navigate(`/home/recent/${item.id}`, {
+    navigate(`/route-preview/${item.id}`, {
       state: { item },
     });
   };
@@ -35,7 +35,7 @@ const Item = ({ item, title, onClick }) => {
         <p className="font-bold">{displayTitle}</p>
       </div>
       <span className="">
-        <img src={navigation} alt="navigation" />
+        <ChevronRight className="w-6 h-6" />
       </span>
     </button>
   );

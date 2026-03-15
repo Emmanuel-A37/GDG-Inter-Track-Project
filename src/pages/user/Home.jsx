@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 import BuildingIcon from "../../components/Icons/BuildingIcon.jsx";
 import ContactIcon from "../../components/Icons/ContactIcon.jsx";
 
-const Home = () => {
+const   Home = () => {
   const [entries, setEntries] = useState([]);
 
   useEffect(() => {

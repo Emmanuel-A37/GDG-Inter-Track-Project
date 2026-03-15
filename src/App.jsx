@@ -79,7 +79,7 @@ const App = () => {
         /> */}
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
-        <Route path="/" element={<Home />} />
+        {/* <Route path="/" element={<Home />} /> */}
         <Route path="/buildings" element={<Buildings />} />
         <Route path="/route/:id" element={<RoutePreview />} />
         <Route path="/admin/upload-route" element={<AdminProtectedRoute><UploadDirectionsDesktop /></AdminProtectedRoute>} />
